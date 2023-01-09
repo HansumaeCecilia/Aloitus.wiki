@@ -19,3 +19,7 @@ def huuhaa(etunimi, sukunimi):
 ```
 
 | Asetus | Arvo |
+|---|---|
+RAM | 64 GB
+CPU | Intel i7
+HDU | 8 TB
