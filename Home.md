@@ -23,3 +23,8 @@ def huuhaa(etunimi, sukunimi):
 RAM | 64 GB
 CPU | Intel i7
 HDU | 8 TB
+NIC | 10 Gbps
+
+> :warning: Älä koskaan koodaa yli kahta tuntia yhteen menoon!
+
+> :bulb: Kätevä tapa...
